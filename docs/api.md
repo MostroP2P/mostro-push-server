@@ -359,7 +359,7 @@ address is non-public.
 
 ## CORS (browser clients)
 
-A web client, such as the Mostro web app at `https://mostro.network/app/`,
+A web client, such as the Mostro web app at `https://app.mostro.network/`,
 registers its FCM Web Push token with `platform: "web"`. Browsers only send
 those cross-origin `POST`s after a successful preflight, so `/api/register`,
 `/api/unregister` and `/api/notify` answer CORS for the origins listed in
